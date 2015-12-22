@@ -1,0 +1,1 @@
+Das ist die Wiki auf Deutsch!
